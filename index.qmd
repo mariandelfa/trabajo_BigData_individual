@@ -1,0 +1,31 @@
+---
+title: "Marian Delfa Baena"      
+image: imagenes/my_foto.jpeg       
+about:
+  template: trestles              
+  image-width: 16em               
+  image-shape: rounded            
+  links:
+    - icon: envelope
+      text: e-mail
+      url: "madelba2@alumni.uv.es"       
+    - icon: github
+      text: Github
+      href: https://github.com/mariandelfa      
+      
+code-tools: false
+---
+        
+Hola, soy Marian Delfa Baena.
+      
+Esta web sirve para presentar el trabajo final individual para la asignatura **"Programación y manejo de datos en la era Del Big Data"**, optativa de GECO en la Facultad de Economía de la Universitat de València.
+
+La web de la asignatura está [aquí](https://perezp44.github.io/intro-ds-25-26-web/){target="_blank"} y los trabajos de mis compañeros de curso puedes verlos [aquí](https://perezp44.github.io/intro-ds-25-26-web/05-trabajos-estudiantes.html){target="_blank"}.
+
+---
+
+### Mi trabajo: "El gran problema del desempleo"
+
+El objetivo de este proyecto es analizar la evolución del mercado laboral en Europa durante el periodo 2020-2024. Utilizando datos oficiales de **Eurostat** y herramientas de programación en R, he creado visualizaciones interactivas para entender cómo afecta el desempleo a los diferentes países miembros y comparar sus tendencias respecto a la media europea.
+
+El trabajo puede verse [aquí](my_trabajo_BigData.html).
